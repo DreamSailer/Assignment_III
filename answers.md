@@ -161,6 +161,9 @@ tr ' ' '\n' < tokenized.txt | sort | uniq -c
 **Comment**
 The tr comand replaces spaces with newlines, placing each token on a separate line. The sort command groups identical tokens together, and uniq -c counts their frequencies. 
 
+### Question 7: Numeric and reverse sorting
+
+-n sorts the frequencies numerically. -r reverses the sorting order and plces the highest frequency first. In my environment, removing -n did not chaneg the first 20 results.  Removing -r resulted in ascending rather than descending order. 
 
 
 
