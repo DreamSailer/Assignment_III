@@ -15,3 +15,45 @@ chapter02.txt  chapter04.txt  chapter06.txt  chapter08.txt  chapter10.txt  chapt
 
 The wildcard pattern [0-9][0-9] matches two consecutive digits used only in the names of the chapters.
 
+### Question 2: Finding all mentions of Dinah across all chapters
+
+**Command**
+grep Dinah chapter[0-9][0-9].txt
+
+**Output**
+chapter01.txt:talking again. ‘Dinah’ll miss me very much to-night, I should think!’
+chapter01.txt:(Dinah was the cat.) ‘I hope they’ll remember her saucer of milk at
+chapter01.txt:tea-time. Dinah my dear! I wish you were down here with me! There are no
+chapter01.txt:Dinah, and saying to her very earnestly, ‘Now, Dinah, tell me the truth:
+chapter02.txt:about it. And yet I wish I could show you our cat Dinah: I think you’d
+chapter03.txt:‘I wish I had our Dinah here, I know I do!’ said Alice aloud, addressing
+chapter03.txt:‘And who is Dinah, if I might venture to ask the question?’ said the
+chapter03.txt:‘Dinah’s our cat. And she’s such a capital one for catching mice you
+chapter03.txt:‘I wish I hadn’t mentioned Dinah!’ she said to herself in a melancholy
+chapter03.txt:cat in the world! Oh, my dear Dinah! I wonder if I shall ever see you
+chapter04.txt:a rabbit! I suppose Dinah’ll be sending me on messages next!’ And she
+chapter04.txt:think,’ Alice went on, ‘that they’d let Dinah stop in the house if it
+chapter04.txt:out as loud as she could, ‘If you do. I’ll set Dinah at you!’
+
+**Comment**
+The grep command searches all chapters except for front- and backmatter for the name Dinah and finds and displays the matching lines in four chapters
+
+**Additional command**
+grep -c Dinah chapter[0-9][0-9].txt
+
+**Ouput**
+chapter01.txt:4
+chapter02.txt:1
+chapter03.txt:5
+chapter04.txt:3
+chapter05.txt:0
+chapter06.txt:0
+chapter07.txt:0
+chapter08.txt:0
+chapter09.txt:0
+chapter10.txt:0
+chapter11.txt:0
+chapter12.txt:0
+
+**Comment**
+-c counts the number of lines containing Dinah in each chapter.
