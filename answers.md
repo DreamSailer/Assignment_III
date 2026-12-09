@@ -79,3 +79,29 @@ chapter12.txt:23
 
 **Comment**
 The grep command with -c counts the number of lines containing Alice in each chapter
+
+### Question 4: Writing a Bash script
+
+***script***
+[question4.sh](question4.sh)
+
+**Command**
+bash question4.sh
+
+**Output**
+chapter01.txt:28	   212 chapter01.txt
+chapter02.txt:24	   201 chapter02.txt
+chapter03.txt:23	   244 chapter03.txt
+chapter04.txt:31	   261 chapter04.txt
+chapter05.txt:35	   296 chapter05.txt
+chapter06.txt:43	   317 chapter06.txt
+chapter07.txt:51	   339 chapter07.txt
+chapter08.txt:38	   303 chapter08.txt
+chapter09.txt:51	   317 chapter09.txt
+chapter10.txt:30	   299 chapter10.txt
+chapter11.txt:16	   258 chapter11.txt
+chapter12.txt:23	   283 chapter12.txt
+	  3330 total
+**Comment**
+The Bash script uses grep -c to count lines containing Alice and wc -l to count all lines in each chapter.
+
