@@ -57,3 +57,25 @@ chapter12.txt:0
 
 **Comment**
 -c counts the number of lines containing Dinah in each chapter.
+
+### Question 3: The number of occurrences of the word Alice in each of the chapters
+
+**Command**
+grep -c Alice chapter[0-9][0-9].txt
+
+**Output**
+chapter01.txt:28
+chapter02.txt:24
+chapter03.txt:23
+chapter04.txt:31
+chapter05.txt:35
+chapter06.txt:43
+chapter07.txt:51
+chapter08.txt:38
+chapter09.txt:51
+chapter10.txt:30
+chapter11.txt:16
+chapter12.txt:23
+
+**Comment**
+The grep command with -c counts the number of lines containing Alice in each chapter
