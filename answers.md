@@ -128,3 +128,71 @@ chapter12.txt 0.0812720848056537
 
 **comment**
 The python script reads the output of question4 through sys.stdin, extracts the two counts, and computes the proportion through dividing the number lines containing Alice by the total number of lines in each chapter
+
+### Question 6 List of types with token counts
+
+**Command**
+
+tr ' ' '\n' < tokenized.txt | sort | uniq -c 
+
+**output**
+
+    450 !
+     51 (
+     56 )
+     60 *
+   2418 ,
+    264 --
+    989 .
+    233 :
+    194 ;
+    202 ?
+      7 [
+      2 ]
+      4 _
+    631 a
+      1 a-piece
+      1 abide
+      1 able
+     94 about
+      3 above
+      1 absence
+
+**Comment**
+The tr comand replaces spaces with newlines, placing each token on a separate line. The sort command groups identical tokens together, and uniq -c counts their frequencies. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
