@@ -101,7 +101,7 @@ chapter09.txt:51	   317 chapter09.txt
 chapter10.txt:30	   299 chapter10.txt
 chapter11.txt:16	   258 chapter11.txt
 chapter12.txt:23	   283 chapter12.txt
-	  3330 total
 **Comment**
 The Bash script uses grep -c to count lines containing Alice and wc -l to count all lines in each chapter.
+The head -n -1 command excludes the final line containing the total numbers of lines across all chapters.
 
