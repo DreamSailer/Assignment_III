@@ -105,3 +105,26 @@ chapter12.txt:23	   283 chapter12.txt
 The Bash script uses grep -c to count lines containing Alice and wc -l to count all lines in each chapter.
 The head -n -1 command excludes the final line containing the total numbers of lines across all chapters.
 
+### Question 5: The proportion of lines that mention Alice in each chapter
+
+python script: [question5.py](question5.py)
+
+**Command**
+bash question4.sh | python3 question5.py
+
+**output**
+chapter01.txt 0.1320754716981132
+chapter02.txt 0.11940298507462686
+chapter03.txt 0.0942622950819672
+chapter04.txt 0.11877394636015326
+chapter05.txt 0.11824324324324324
+chapter06.txt 0.13564668769716087
+chapter07.txt 0.1504424778761062
+chapter08.txt 0.1254125412541254
+chapter09.txt 0.1608832807570978
+chapter10.txt 0.10033444816053512
+chapter11.txt 0.06201550387596899
+chapter12.txt 0.0812720848056537
+
+**comment**
+The python script reads the output of question4 through sys.stdin, extracts the two counts, and computes the proportion through dividing the number lines containing Alice by the total number of lines in each chapter
